@@ -13,6 +13,6 @@
 |4|Seguridad: Protección de datos contra accesos no autorizados o modificaciones indebidas.|
 |-|-|
 
-|Mantenibilidad: Código limpio y modular para facilitar futuras mejoras.|
+|5|Mantenibilidad: Código limpio y modular para facilitar futuras mejoras.|
 |-|-|
 
