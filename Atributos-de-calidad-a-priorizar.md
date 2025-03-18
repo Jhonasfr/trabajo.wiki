@@ -8,3 +8,4 @@
 |Se deben minimizar los pasos para registrar, buscar y ordenar estudiantes.|
 
 |Diseño responsivo para acceso en distintos dispositivos.|
+|-|-|
