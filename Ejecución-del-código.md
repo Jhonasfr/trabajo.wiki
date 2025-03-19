@@ -6,14 +6,14 @@ Características
 *Base de datos SQLite:* Almacena estudiantes nombre y edad.  
 *API REST:* Soporta GET, POST, PUT y DELETE para la gestión de estudiantes.  
 
-## ⚙ Requisitos Previos  
+##  Requisitos Previos  
 
 - *Python 3.x* instalado en tu sistema.  
 - *Flask* y otras dependencias (se instalan con pip).  
 
 ---
 
-## 🛠 Instalación y Ejecución  
+##  Instalación y Ejecución  
 
 ### 1) Clonar el repositorio  
 
