@@ -11,14 +11,14 @@ Se ha elegido el patrón Modelo-Vista-Controlador (MVC) para estructurar el sist
 
 
 **3. Tecnologías y Herramientas**
-* Backend: Django (Python)
-* Base de Datos: Base de datos de Django (SQLite por defecto, con posibilidad de cambiar a PostgreSQL o MySQL)
-* Frontend: HTML, CSS
-* Despliegue: Servidor local o en la nube (Heroku/AWS) o vercel.
+* Backend: Flask (Python)
+* Base de Datos: Base de datos SQLite
+* Frontend: HTML, CSS, JS
+* Despliegue: Servidor local.
 
 
 **4. Decisiones de Diseño Clave**
-* Se utilizará la base de datos de Django, lo que facilita la integración y gestión de datos mediante el ORM de Django.
+* Se utilizará la base SQLite.
 * Implementación de búsqueda y ordenamiento eficiente para facilitar la gestión de estudiantes.
-* Uso de formularios Django para agregar y buscar estudiantes de manera sencilla.
+* Uso de formularios flask
 * Posibilidad de escalar a una API REST con Django REST Framework si se requiere integración con otras plataformas.
